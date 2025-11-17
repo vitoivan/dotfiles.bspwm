@@ -13,19 +13,19 @@ echo "starting ibus"
 ibus-daemon &
 
 echo "starting touchpad script"
-~/.config/bspwm/scripts/touchpad.sh &
+~/dotfiles/bspwm/scripts/touchpad.sh &
 
 echo "starting picom script"
-~/.config/picom/launch.sh &
+~/dotfiles/picom/launch.sh &
 
 echo "starting sxhkd script"
-~/.config/sxhkd/launch.sh &
+~/dotfiles/sxhkd/launch.sh &
 
 # echo "starting keepalive script"
 # ~/keepalive.sh &
 
 echo "starting polybar script"
-~/.config/polybar/launch.sh $monitor &
+~/dotfiles/polybar/launch.sh $monitor &
 
 echo "restoring background"
 nitrogen --restore &
